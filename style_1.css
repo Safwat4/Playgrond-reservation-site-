@@ -1,0 +1,506 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+#banner {
+    background: url(images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.logo {
+    width: 100px;
+    position: absolute;
+    top: 4%;
+    left: 7%;
+}
+
+.banner_text {
+    text-align: center;
+    color: #fff;
+    padding-top: 60px;
+
+}
+
+.banner_text h1 {
+    font-size: 100px;
+    font-family: 'Archivo Black', sans-serif;
+    margin-top: 30px;
+}
+
+.banner_text p {
+    font-size: 20px;
+    font-weight: 600;
+    max-width: 700px;
+    /* Adjust the maximum width as needed */
+    margin-left: auto;
+    /* Center the paragraph by setting left margin to auto */
+    margin-right: auto;
+    /* Center the paragraph by setting right margin to auto */
+    text-align: left;
+    /* Align the text to the left */
+    font-family: 'Inter', sans-serif;
+    margin-top: 48px;
+    line-height: 1.5;
+}
+
+.banner_btn {
+    margin: 70px auto 0;
+}
+
+/* الكود الي بيعدل علي الكلام الي جوا البوتن */
+.banner_btn a {
+    width: 150px;
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 60px;
+    padding: 12px 0;
+    color: #fff;
+    border: .5px solid #fff;
+    position: relative;
+    z-index: 1;
+    transition: color 0.4s;
+    border-radius: 30px;
+}
+
+/* الكود الي بيعدل علي التحرك الي بيحصل لما الماوس يقف عليه */
+.banner_btn a span {
+    width: 0%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 30px;
+
+}
+
+.banner_btn a:hover span {
+    width: 100%;
+    background: #609b65;
+
+}
+
+.banner_btn a:hover {
+    color: black;
+}
+
+/*الجزء الخاص بالتعديل علي الناف بار */
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+
+}
+
+
+
+.nav-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 19px;
+    margin: 0;
+    /* Add this to remove default margin */
+    position: relative;
+}
+
+/* الكود ده بيعدل علي الكلام في الناف بار  */
+
+.nav-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    padding: 8px 15px;
+    /* Adjust padding as needed */
+}
+
+.nav-links ul li a:hover::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    background-color: #397a3b;
+    z-index: -1;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-links ul li a:hover {
+    background: #609b65;
+    border-radius: 25px;
+    color: #000000;
+}
+                            /* Media Query*/
+@media screen and (max-width: 770px) {
+    /* Adjust styles for smaller screens here */
+
+    #banner {
+        background-position: center;
+        height: auto; /* Adjust height as needed for smaller screens */
+    }
+
+    .logo {
+        width: 80px; /* Adjust logo size for smaller screens */
+        left: 5%; /* Adjust logo position for smaller screens */
+    }
+
+    .banner_text {
+        padding-top: 30px; /* Adjust padding for smaller screens */
+    }
+
+    .banner_text h1 {
+        font-size: 60px; /* Adjust font size for smaller screens */
+    }
+
+    .banner_text p {
+        font-size: 16px; /* Adjust font size for smaller screens */
+        max-width: 100%; /* Adjust maximum width for smaller screens */
+        margin-top: 30px; /* Adjust margin for smaller screens */
+    }
+
+    .banner_btn {
+        margin: 40px auto 0; /* Adjust margin for smaller screens */
+    }
+
+    .banner_btn a {
+        width: 120px; /* Adjust button width for smaller screens */
+        font-size: 18px; /* Adjust font size for smaller screens */
+        margin: 0 40px; /* Adjust margin for smaller screens */
+    }
+
+    .nav-links {
+        padding: 2% 4%; /* Adjust padding for smaller screens */
+    }
+
+    .nav-links ul li {
+        padding: 8px 12px; /* Adjust padding for smaller screens */
+    }
+
+    .nav-links ul li a {
+        font-size: 20px; /* Adjust font size for smaller screens */
+        padding: 8px 10px; /* Adjust padding for smaller screens */
+    }
+}
+
+/*------------------ facilities ------------- */
+#club {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.facilities {
+    width: 88%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.facilities h1 {
+    margin-bottom: 22px;
+    text-align: center;
+    color: #609b65;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 82px;
+    margin-bottom: 20px; /* Use margin instead of padding */
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.fac_col {
+    flex-basis: 33%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.fac_col img {
+    width: 100%;
+    display: block;
+    border-radius: 50px;
+    width: 400px;
+    height: 400px;
+}
+
+.fac_col p {
+    padding: 0;
+    margin-top: 10px;
+}
+/* Media Query for screens with a maximum width of 770px */
+@media screen and (max-width: 770px) {
+    .facilities h1 {
+        font-size: 50px; /* Adjust font size for smaller screens */
+    }
+
+    .row {
+        flex-direction: column; /* Stack columns on top of each other for smaller screens */
+    }
+
+    .fac_col {
+        flex-basis: 100%; /* Full width for smaller screens */
+    }
+
+    .fac_col img {
+        width: 100%; /* Make images take full width */
+        height: auto; /* Maintain aspect ratio */
+    }
+}
+
+
+/* ------------- testimonial -----------------*/
+#testimonial {
+    width: 100%;
+    padding: 70px 0;
+    background-color: #efefef;
+}
+
+.title-text h1 {
+    text-align: center;
+    padding-bottom: 70px;
+    font-size: 70px;
+    color: #609b65;
+    font-family: 'Archivo Black', sans-serif;
+    font-weight: 600;
+}
+
+.testimonial_row {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.testimonial_col {
+    flex-basis: 28%;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 10px 20px 3px #00968814;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.testimonial_col p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.user img {
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+    border-radius: 50px;
+}
+
+.user_info .fa {
+    margin-left: 10px;
+    color: #E4405F;
+    font-size: 20px;
+}
+
+.user_info small {
+    color: #009688;
+}
+
+.testimonial_col:hover {
+    transform: translateY(-7px);
+}
+
+/* Media Query for screens with a maximum width of 770px */
+@media screen and (max-width: 770px) {
+    .testimonial_col {
+        flex-basis: 100%; /* Full width for smaller screens */
+    }
+}
+
+
+
+/*--------------------------------About Page--------------------------------*/
+
+#About {
+    background: url(images/about.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* width: 100%; */
+}
+
+.about {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.about h1 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 60px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.container {
+    display: flex;
+    /* Add this to make it a flex container */
+    justify-content: space-between;
+    /* Adjust this based on your layout preference */
+    flex-wrap: wrap;
+    /* Allow items to wrap to the next line */
+}
+
+
+.paragraph p {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 600;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    margin-top: 30px;
+    line-height: 1.5;
+    padding-left: 25px;
+}
+
+@media screen and (max-width: 770px) {
+    #About {
+        height: auto;
+    }
+
+    .about {
+        width: 100%;
+    }
+
+    .about h1 {
+        font-size: 40px;
+    }
+
+    .paragraph p {
+        font-size: 18px;
+        padding-left: 15px;
+    }
+}
+
+/********** footer **********/
+
+#footer {
+
+    padding: 100px 20px;
+    background-color: #efefef;
+    position: relative;
+}
+
+.footer_row {
+
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer_left,
+.footer_right {
+    flex-basis: 45%;
+    padding: 10px;
+    margin-bottom: 20px;
+
+}
+
+.footer_right {
+    text-align: right;
+    font-size: 20px;
+    color: #2d9f36;
+    margin: 10px;
+
+}
+
+.footer_row h1 {
+    margin: 10px 0;
+}
+
+.footer_row p {
+    line-height: 35px;
+}
+
+.footer_left {
+
+    font-size: 20px;
+    color: #2d9f36;
+    margin: 10px;
+
+}
+
+
+.social_links {
+    text-align: center;
+
+}
+
+.social_links .fa {
+    height: 40px;
+    width: 40px;
+    font-size: 20px;
+    line-height: 40px;
+    border: 1px solid #1fb827;
+    margin: 40px 5px 0;
+    color: #609b65;
+    cursor: pointer;
+    transition: .5s;
+
+}
+
+.social_links .fa:hover {
+    background: #15511a;
+    color: #fff;
+    transform: translateY(-7px);
+}
+
+.social_links p {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 770px) {
+    .footer_left,
+    .footer_right{
+        flex-basis: 100%;
+        font-size: 14px;
+    }
+    .footer_img{
+        top: 25%;
+    }
+}
